@@ -1,0 +1,65 @@
+/* Top bar */
+.top-bar {
+  background-color: #ffcc00;
+  font-size: 14px;
+}
+.top-bar img {
+  vertical-align: middle;
+}
+.small-link {
+  font-size: 13px;
+  text-decoration: none;
+  color: black;
+}
+.small-link:hover {
+  text-decoration: underline;
+}
+.search-box {
+  padding: 3px 5px;
+  font-size: 14px;
+}
+
+/* Logo section */
+.logo-bar {
+  background-color: white;
+}
+.logo-bar h6 {
+  font-size: 16px;
+}
+
+/* Navbar */
+.bg-primary {
+  background-color: #042f5a !important;
+}
+.navbar-dark .navbar-nav .nav-link {
+  color: white;
+  font-weight: 600;
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+  background-color: #021d36;
+}
+.dropdown-menu {
+  font-size: 14px;
+}
+
+/* Desktop hover dropdown */
+@media (min-width: 992px) {
+  .navbar-nav .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 991px) {
+  .top-bar, .logo-bar {
+    flex-direction: column;
+    text-align: center;
+  }
+  .top-bar div, .logo-bar div {
+    margin-bottom: 5px;
+  }
+  .search-box {
+    width: 100px;
+  }
+}

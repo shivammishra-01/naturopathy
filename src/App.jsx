@@ -1,6 +1,9 @@
 import React, { useEffect,useState } from 'react'
 import { Route, Routes } from 'react-router-dom'
+import { GlobalProvider } from "../src/components/Context/GlobalContext";
+import SearchTranslateBar from "../src/components/SearchTranslateBar";
 import About from './components/About'
+import Navbar from './components/Navbar'
 import Home from './components/Home'
 import Objectives from './components/Objectives'
 import Downloads from './components/Downloads'
@@ -53,10 +56,13 @@ const App = () => {
    
   return (
     <>
-
+         <GlobalProvider>
+      {/* 🔍 Language + Search bar (Global) */}
+      {/* <SearchTranslateBar /> */}
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/about' element={<About />} />
+        <Route path='/Navbar' element={<Navbar />} />
         <Route path='/objectives' element={<Objectives />} />
         <Route path='/downloads' element={<Downloads />} />
         <Route path='/gallery' element={<Gallery />} />
@@ -79,6 +85,7 @@ const App = () => {
         <Route path='/report' element={<Report/>} />
       </Routes>
       <Footer visitorCount={visitorCount}/>
+      </GlobalProvider>
     </>
   )
 }

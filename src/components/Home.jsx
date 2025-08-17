@@ -1,12 +1,14 @@
 import React from 'react'
-import Header from './Header'
+import Navbar from './Navbar'
+// import Header from './Header'
 import Content from './Content'
 import Article from './Article'
 
 const Home = () => {
   return (
     <>
-         <Header/>
+         {/* <Header/> */}
+         <Navbar/>
          <Content/>
          <Article/>
     

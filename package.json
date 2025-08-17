@@ -5,14 +5,15 @@
   "type": "module",
   "homepage": "https://sidaq2908.github.io/naturopathy-app",
   "scripts": {
-    "dev": "vite",
-    "lint": "eslint .",
-    "preview": "vite preview",
-    "generate-time": "node generate-time.cjs",
-    "build": "npm run generate-time && cross-env NODE_ENV=production vite build",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
-  },
+  "start": "vite",
+  "dev": "vite",
+  "lint": "eslint .",
+  "preview": "vite preview",
+  "generate-time": "node generate-time.cjs",
+  "build": "npm run generate-time && cross-env NODE_ENV=production vite build",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d dist"
+},
   "dependencies": {
     "axios": "^1.10.0",
     "bootstrap": "^5.3.6",
